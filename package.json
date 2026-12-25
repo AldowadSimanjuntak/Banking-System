@@ -39,7 +39,7 @@
     "morgan": "^1.10.0",
     "multer": "2.5.0",
     "node-qr-image": "^0.0.1",
-    "nodemailer": "^10.1.0",
+    "nodemailer": "^11.0.2",
     "passport": "^0.7.0",
     "passport-google-oauth20": "^2.0.0",
     "passport-local": "^1.0.0",
